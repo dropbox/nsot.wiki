@@ -1,3 +1,3 @@
 Welcome to the NSoT wiki!
 
-Coming soon. Stuff.
+Documentation for NSoT can be found at https://nsot.readthedocs.org
